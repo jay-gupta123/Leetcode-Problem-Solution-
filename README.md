@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/jay-gupta123/Leetcode-Problem-Solution-/tree/master/0011-container-with-most-water) |
+| [0039-combination-sum](https://github.com/jay-gupta123/Leetcode-Problem-Solution-/tree/master/0039-combination-sum) |
 | [0238-product-of-array-except-self](https://github.com/jay-gupta123/Leetcode-Problem-Solution-/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/jay-gupta123/Leetcode-Problem-Solution-/tree/master/0283-move-zeroes) |
 | [0334-increasing-triplet-subsequence](https://github.com/jay-gupta123/Leetcode-Problem-Solution-/tree/master/0334-increasing-triplet-subsequence) |
@@ -204,4 +205,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/jay-gupta123/Leetcode-Problem-Solution-/tree/master/0023-merge-k-sorted-lists) |
+## Backtracking
+|  |
+| ------- |
+| [0039-combination-sum](https://github.com/jay-gupta123/Leetcode-Problem-Solution-/tree/master/0039-combination-sum) |
 <!---LeetCode Topics End-->
