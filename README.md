@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/jay-gupta123/Leetcode-Problem-Solution-/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/jay-gupta123/Leetcode-Problem-Solution-/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [1732-find-the-highest-altitude](https://github.com/jay-gupta123/Leetcode-Problem-Solution-/tree/master/1732-find-the-highest-altitude) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/jay-gupta123/Leetcode-Problem-Solution-/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/jay-gupta123/Leetcode-Problem-Solution-/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/jay-gupta123/Leetcode-Problem-Solution-/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/jay-gupta123/Leetcode-Problem-Solution-/tree/master/2225-find-players-with-zero-or-one-losses) |
@@ -43,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0142-linked-list-cycle-ii](https://github.com/jay-gupta123/Leetcode-Problem-Solution-/tree/master/0142-linked-list-cycle-ii) |
 | [1207-unique-number-of-occurrences](https://github.com/jay-gupta123/Leetcode-Problem-Solution-/tree/master/1207-unique-number-of-occurrences) |
 | [1657-determine-if-two-strings-are-close](https://github.com/jay-gupta123/Leetcode-Problem-Solution-/tree/master/1657-determine-if-two-strings-are-close) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/jay-gupta123/Leetcode-Problem-Solution-/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/jay-gupta123/Leetcode-Problem-Solution-/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/jay-gupta123/Leetcode-Problem-Solution-/tree/master/2225-find-players-with-zero-or-one-losses) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/jay-gupta123/Leetcode-Problem-Solution-/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -86,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0443-string-compression](https://github.com/jay-gupta123/Leetcode-Problem-Solution-/tree/master/0443-string-compression) |
 | [0856-score-of-parentheses](https://github.com/jay-gupta123/Leetcode-Problem-Solution-/tree/master/0856-score-of-parentheses) |
 | [1657-determine-if-two-strings-are-close](https://github.com/jay-gupta123/Leetcode-Problem-Solution-/tree/master/1657-determine-if-two-strings-are-close) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/jay-gupta123/Leetcode-Problem-Solution-/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/jay-gupta123/Leetcode-Problem-Solution-/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/jay-gupta123/Leetcode-Problem-Solution-/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2390-removing-stars-from-a-string](https://github.com/jay-gupta123/Leetcode-Problem-Solution-/tree/master/2390-removing-stars-from-a-string) |
@@ -140,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1657-determine-if-two-strings-are-close](https://github.com/jay-gupta123/Leetcode-Problem-Solution-/tree/master/1657-determine-if-two-strings-are-close) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/jay-gupta123/Leetcode-Problem-Solution-/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/jay-gupta123/Leetcode-Problem-Solution-/tree/master/2225-find-players-with-zero-or-one-losses) |
 ## Stack
 |  |
