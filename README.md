@@ -115,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/jay-gupta123/Leetcode-Problem-Solution-/tree/master/0278-first-bad-version) |
 | [1004-max-consecutive-ones-iii](https://github.com/jay-gupta123/Leetcode-Problem-Solution-/tree/master/1004-max-consecutive-ones-iii) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/jay-gupta123/Leetcode-Problem-Solution-/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Sliding Window
@@ -213,4 +214,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0039-combination-sum](https://github.com/jay-gupta123/Leetcode-Problem-Solution-/tree/master/0039-combination-sum) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/jay-gupta123/Leetcode-Problem-Solution-/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
